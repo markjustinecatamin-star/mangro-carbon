@@ -16,3 +16,5 @@ typechain-types/
 .vscode/
 satellite-engine/.venv/
 __pycache__/
+satellite-engine/.venv/
+__pycache__/
