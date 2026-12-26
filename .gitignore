@@ -14,3 +14,5 @@ typechain-types/
 # OS and VS Code
 .DS_Store
 .vscode/
+satellite-engine/.venv/
+__pycache__/
