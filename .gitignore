@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node / Web3 / Next.js
+node_modules/
+.next/
+artifacts/
+cache/
+typechain-types/
+
+# OS and VS Code
+.DS_Store
+.vscode/
